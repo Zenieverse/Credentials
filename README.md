@@ -1,4 +1,8 @@
+Credly https://www.credly.com/users/nga-nguyen.zen 
+
 # Credentials
+
+
 Ai, Web3, Law, Languages, ...
 
 Language:
