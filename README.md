@@ -1,5 +1,5 @@
 Thanks to  the Share is Care spirit by In Memoriam: Prof. Dr. Philipp Sandner, Visionary Leader and DEA Co-Founder. I've joined 5 programs there of which 2 had him as a mentor. My medium channel at @zengiverse started out upon the initial program under his mentorship.
-He lived a Legend and left a Legacy
+He lived a Legend and left a Legacy 
 
 'Must have been great to be You
 
@@ -10,6 +10,8 @@ Blessed Heart for social blockchains
 Deared on by us all, though left
 
 Till Legacy sparks up lives'
+
+https://digital-euro-association.de/blog/in-memoriam-philipp-sandner?success=true 
 
 Credly https://www.credly.com/users/nga-nguyen.zen 
 
