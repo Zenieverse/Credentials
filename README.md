@@ -2,9 +2,13 @@ Thanks to  the Share is Care spirit by In Memoriam: Prof. Dr. Philipp Sandner, V
 He lived a Legend and left a Legacy
 
 'Must have been great to be You
+
 Great Vibe for global interests
+
 Blessed Heart for social blockchains
+
 Deared on by us all, though left
+
 Till Legacy sparks up lives'
 
 Credly https://www.credly.com/users/nga-nguyen.zen 
