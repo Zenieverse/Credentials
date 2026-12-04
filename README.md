@@ -20,7 +20,20 @@ https://linktr.ee/zengiverse this used to be where my Edu Portfolio kept. The em
 # Credentials
 
 
-Ai, Web3, Law, Languages, ...
+Ai, Web3, Law, Languages, Sustainabilitz, ...
+
+Sustainabilitz
+
+https://coursera.org/share/59afceb7862e51f8f30f5fb01a93cb5d 
+
+https://coursera.org/share/1a0e830c7d9d2a65a2c85f387c040410
+
+https://courses.globalgoodwillambassadors.org/certificates/8z69bhbkvm
+
+https://coursera.org/share/e9a5b30c96441ade65377a512ed36f03
+
+https://coursera.org/share/6418e5b0b1546d61b8c8cb8096f2ff1c
+
 
 Language:
 
@@ -32,11 +45,29 @@ AI
 
 Prompting: 
 
+https://coursera.org/share/f2d903dc57118b8885936866466c6b6f 
+
 https://www.coursera.org/account/accomplishments/verify/THE204HEQ875?utm_source=ios&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course
 
 https://www.coursera.org/account/accomplishments/specialization/2CVR7MRNIXG7
 
 AI Fluency for Creative Work
+
+https://www.datacamp.com/statement-of-accomplishment/track/8afad4baf80abeafc398c21e92f940d1c048f789?raw=1
+
+https://coursera.org/share/ef5e77ac57d1ff3cd54ea2c53fa0c628
+
+https://coursera.org/share/a1095eec5a84d9f8509fab3f9e6990b0
+
+https://www.coursera.org/account/accomplishments/certificate/QGC9ZQ4SLHA7
+
+https://learn.turing.ac.uk/pluginfile.php/1/tool_certificate/issues/1700059155/3878898596NN.pdf
+
+https://www.datacamp.com/statement-of-accomplishment/track/04fa9d4602fb8f1f1946129423894c476d264b16?raw=1
+
+https://www.datacamp.com/completed/statement-of-accomplishment/track/205f415b931659061be42ec29fb42a4b404187bf
+
+
 
 https://academy.claude.com/verify/2e1d7c28d612612dcee43552992e853b 
 
@@ -58,6 +89,8 @@ Currently Enrolled: Digital Currency / Blockchain and Digital Assets from Sept 2
 
 
 Law:
+
+https://coursera.org/share/ba6953df2991e9f1adde676825484871
 
 https://drive.google.com/file/d/1-iODyK3_NNtmaqngL5_BhABeV9utyeLC/view?usp=drivesdk
 
