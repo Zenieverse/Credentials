@@ -1,5 +1,7 @@
 Credly https://www.credly.com/users/nga-nguyen.zen 
 
+https://linktr.ee/zengiverse this used to be where my Edu Portfolio kept. The email associated with it was compromised from afar, hacked wifi. And luckily, the mind storing academic gems is always with me! wherever I happen to move to. 
+
 # Credentials
 
 
