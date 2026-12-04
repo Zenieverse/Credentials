@@ -22,7 +22,7 @@ https://linktr.ee/zengiverse this used to be where my Edu Portfolio kept. The em
 
 Ai, Web3, Law, Languages, Sustainabilitz, ...
 
-Sustainabilitz
+Sustainability
 
 https://coursera.org/share/59afceb7862e51f8f30f5fb01a93cb5d 
 
