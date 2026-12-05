@@ -42,7 +42,6 @@ English Proficiency: https://drive.google.com/file/d/1Zy7l32gv4YRpTI81EmdvEH9-DR
 
 Conversational French
 
-AI
 
 Prompting: 
 
@@ -51,6 +50,8 @@ https://coursera.org/share/f2d903dc57118b8885936866466c6b6f
 https://www.coursera.org/account/accomplishments/verify/THE204HEQ875?utm_source=ios&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course
 
 https://www.coursera.org/account/accomplishments/specialization/2CVR7MRNIXG7
+
+AI
 
 AI Fluency for Creative Work
 
