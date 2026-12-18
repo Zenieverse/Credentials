@@ -16,6 +16,10 @@ https://digital-euro-association.de/blog/in-memoriam-philipp-sandner?success=tru
 
 https://linktr.ee/zengiverse this used to be where my Edu Portfolio kept. The email associated with it was compromised from afar, hacked wifi. And luckily, the mind storing academic gems is always with me! wherever I happen to move to. 
 
+# Portfolio
+
+https://aistudio.google.com/wrapped/c80cd8e8-c47b-455f-b973-653fd0720cea
+
 # Credentials
 
 Credly https://www.credly.com/users/nga-nguyen.zen 
