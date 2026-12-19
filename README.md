@@ -24,7 +24,7 @@ https://aistudio.google.com/wrapped/c80cd8e8-c47b-455f-b973-653fd0720cea
 Credly https://www.credly.com/users/nga-nguyen.zen 
 
 
-Ai, Web3, Law, Languages, Sustainabilitz, ...
+Ai, Web3, Law, Languages, Sustainabilities, ...
 
 Sustainability
 
