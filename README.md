@@ -41,6 +41,8 @@ https://coursera.org/share/6418e5b0b1546d61b8c8cb8096f2ff1c
 
 Language:
 
+Vietnamese: Native
+
 English Proficiency: https://drive.google.com/file/d/1Zy7l32gv4YRpTI81EmdvEH9-DR0CgWJf/view?usp=drivesdk
 
 Conversational French
