@@ -1,5 +1,4 @@
-Thanks to  the Share is Care spirit by In Memoriam: Prof. Dr. Philipp Sandner, Visionary Leader and DEA Co-Founder. I've joined 5 programs there of which 2 had him as a mentor. My medium channel at https://medium.com/@Zengiverse (used to be mine, compromised now) started out upon the initial program under his mentorship.
-He lived a Legend and left a Legacy 
+Thanks to  the Share is Care spirit by Prof Dr. Philipp Sandner, In Memoriam: Prof. Dr. Philipp Sandner, Visionary Leader and DEA Co-Founder. I've joined 5 programs there of which 2 had him as a mentor. My medium channel at https://medium.com/@Zengiverse (used to be mine, compromised now) started out upon the initial program under his mentorship. He lived a Legend and left a Legacy 
 
 'Must have been great to be You
 
@@ -16,7 +15,7 @@ https://digital-euro-association.de/blog/in-memoriam-philipp-sandner?success=tru
 
 https://linktr.ee/zengiverse this used to be where my Edu Portfolio kept. The email associated with it was compromised from afar, hacked wifi. And luckily, the mind storing academic gems is always with me! wherever I happen to move to. 
 
-# Portfolio
+# AI hands-on Portfolio: Passport
 
 https://aistudio.google.com/wrapped/c80cd8e8-c47b-455f-b973-653fd0720cea
 
