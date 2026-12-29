@@ -24,6 +24,8 @@ Meetup Organizer in HCMC
 
 https://www.mlh.com/events/hacktoberfest-meet-up-ho-chi-minh-city-x-zen/challenges
 
+https://events.mlh.com/events/14819-hacktoberfest-meet-up-ho-chi-minh-city-x-zen
+
 # Credentials
 
 Credly https://www.credly.com/users/nga-nguyen.zen 
