@@ -19,6 +19,11 @@ https://linktr.ee/zengiverse this used to be where my Edu Portfolio kept. The em
 
 https://aistudio.google.com/wrapped/c80cd8e8-c47b-455f-b973-653fd0720cea
 
+
+Meetup Organizer in HCMC 
+
+https://www.mlh.com/events/hacktoberfest-meet-up-ho-chi-minh-city-x-zen/challenges
+
 # Credentials
 
 Credly https://www.credly.com/users/nga-nguyen.zen 
